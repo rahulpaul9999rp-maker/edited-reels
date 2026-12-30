@@ -1,0 +1,85 @@
+{
+  "source": "raw.mp4",
+  "output": "clean_cut.mp4",
+  "fps": 30,
+  "original_duration": 55.367,
+  "edited_duration": 51.7,
+  "removed_seconds": 3.667,
+  "removed_spans": [
+    {
+      "start": 15.467,
+      "end": 16.067,
+      "reason": "silence after question"
+    },
+    {
+      "start": 23.5,
+      "end": 23.833,
+      "reason": "dead air pause"
+    },
+    {
+      "start": 27.2,
+      "end": 27.667,
+      "reason": "silence before aur tab"
+    },
+    {
+      "start": 30.3,
+      "end": 31.0,
+      "reason": "breath/silence before Acharya Chanakya"
+    },
+    {
+      "start": 39.633,
+      "end": 41.2,
+      "reason": "long silence before kyunki"
+    }
+  ],
+  "keep_segments": [
+    {
+      "start": 0.0,
+      "end": 15.467,
+      "label": "Hook + Problem + Question",
+      "dur": 15.467,
+      "out_start": 0.0,
+      "out_end": 15.467
+    },
+    {
+      "start": 16.067,
+      "end": 23.5,
+      "label": "Real challenges & situations",
+      "dur": 7.433,
+      "out_start": 15.467,
+      "out_end": 22.9
+    },
+    {
+      "start": 23.833,
+      "end": 27.2,
+      "label": "Real identity & behaviour",
+      "dur": 3.367,
+      "out_start": 22.9,
+      "out_end": 26.267
+    },
+    {
+      "start": 27.667,
+      "end": 30.3,
+      "label": "Sanskaar hi kaam aate hain",
+      "dur": 2.633,
+      "out_start": 26.267,
+      "out_end": 28.9
+    },
+    {
+      "start": 31.0,
+      "end": 39.633,
+      "label": "Acharya Chanakya quote",
+      "dur": 8.633,
+      "out_start": 28.9,
+      "out_end": 37.533
+    },
+    {
+      "start": 41.2,
+      "end": 55.367,
+      "label": "Level match + closing punch",
+      "dur": 14.167,
+      "out_start": 37.533,
+      "out_end": 51.7
+    }
+  ]
+}
