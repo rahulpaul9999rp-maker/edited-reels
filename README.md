@@ -1,6 +1,22 @@
 # Edited Reels
 
-## 1. Chanakya Niti — 5 Signs Toxic Environment (`chanakya_5_signs_hd.mp4`)
+## 1. Chanakya Niti — 5 Signs (v2 · Smooth `30 fps`, Zero Repeats, BGM + SFX) (`chanakya_5_v2_hd.mp4`)
+
+- **Direct Download (9:16 HD 30fps):** [chanakya_5_v2_hd.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/chanakya_5_v2_hd.mp4)
+- **Format:** `1080×1920` (9:16), **`30 fps`**, H.264 + AAC stereo `48 kHz` (`17.2 MB`, `36.20s`, `3.98 Mbps`, exact `0.000ms` A/V sync, `-14.7 dB` mean / `-1.1 dB` max)
+- **Fixed in v2:**
+  - **All 3 repeated false starts / stumbles surgically removed** (Whisper-verified repeat-free transcript from `165.58s` raw → `36.20s` punchy viral pacing!)
+  - **Silky `30 fps`** + continuous eased push-in camera zooms + spring-pop transitions
+  - **All 8 matching Apple-keynote 3D clay-and-glass illustrations** (Chanakya, Empty Briefcase, Broken Law Scale, Cracked Shield & Crown, Porcelain Hands & Cracked Heart, Glossy Lime `?`, Crashing Decline Bars, Rising Lime Staircase)
+  - **Evolving BGM + 19 beat-synced SFX** (moody D-minor → bright C-major finale lift + whoosh, pop, click, thud, chime)
+  - **Rapid kinetic Hinglish captions** at high safe-zone (`bottom: 350px` — clears chin & Instagram/YouTube UI)
+
+### Chanakya 5 Signs v2 Preview
+![Chanakya 5 Signs v2 QA](./chanakya_5_v2_qa.jpg)
+
+---
+
+## 2. Chanakya Niti — 5 Signs v1 (`chanakya_5_signs_hd.mp4`)
 
 - **Direct Download (9:16 HD Talking-Head Reel):** [chanakya_5_signs_hd.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/chanakya_5_signs_hd.mp4)
 - **Format:** `1080×1920` (9:16), `24 fps`, H.264 + AAC stereo `48 kHz` (`24.4 MB`, `52.92s`, `3.87 Mbps`, exact A/V sync, `-16.6 dB` mean / `-1.5 dB` max)
