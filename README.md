@@ -1,6 +1,18 @@
 # Edited Reels
 
-## 1. Kinnaur Black Ice — Full Animated 2D Anime Reel (`kinnaur_flow_anime_final.mp4`)
+## 1. Chanakya Niti — 5 Signs Toxic Environment (`chanakya_5_signs_hd.mp4`)
+
+- **Direct Download (9:16 HD Talking-Head Reel):** [chanakya_5_signs_hd.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/chanakya_5_signs_hd.mp4)
+- **Format:** `1080×1920` (9:16), `24 fps`, H.264 + AAC stereo `48 kHz` (`24.4 MB`, `52.92s`, `3.87 Mbps`, exact A/V sync, `-16.6 dB` mean / `-1.5 dB` max)
+- **Edited from:** `165.58s` raw footage → **`52.92s`** punchy reel (`112.7s` dead air, pauses & retakes surgically cut via Whisper + silencedetect), denoised audio normalized to `-14 LUFS`, warm studio color grade
+- **Style:** Inspired by both uploaded references — giant 3D clay-and-glass & animated SVG illustrations over the top wall, bright cream + lime studio motion-graphic cutaways (`Chanakya 5 Cheezein`, animated 5-item checklist, `Soch & Bhavishya` declining curve, `Sahi Sangat` rising finale), and **high safe-zone Hinglish captions** (`bottom: 350px` — clears chin AND stays well above Instagram Reels / YouTube Shorts profile name & Follow button)
+
+### Chanakya 5 Signs Preview
+![Chanakya 5 Signs QA](./chanakya_5_qa.jpg)
+
+---
+
+## 2. Kinnaur Black Ice — Full Animated 2D Anime Reel (`kinnaur_flow_anime_final.mp4`)
 
 - **Direct Download (9:16 Full Animated Anime HD):** [kinnaur_flow_anime_final.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/kinnaur_flow_anime_final.mp4)
 - **Format:** `1080×1920` (9:16), `24 fps`, H.264 + AAC stereo `48 kHz` (`41.1 MB`, `79.55s`, `4.33 Mbps`, `+faststart`, `-17.2 dB` mean / `-2.8 dB` max)
@@ -12,7 +24,7 @@
 
 ---
 
-## 2. Kinnaur Black Ice — Real Animated 2D Cartoon (`kinnaur_2d_animated.mp4`)
+## 3. Kinnaur Black Ice — Real Animated 2D Cartoon (`kinnaur_2d_animated.mp4`)
 
 - **Direct Download (9:16 Animated 2D Cartoon):** [kinnaur_2d_animated.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/kinnaur_2d_animated.mp4)
 - **Format:** `1080×1920` (9:16), `24 fps`, H.264 + AAC stereo (`23.9 MB`, `79.62s`, exact A/V sync, `-15.6 dB` mean / `-1.4 dB` max)
@@ -24,7 +36,7 @@
 
 ---
 
-## 3. Kinnaur Black Ice — 2D Anime Reel (`kinnaur_anime_2d_hd.mp4`)
+## 4. Kinnaur Black Ice — 2D Anime Reel (`kinnaur_anime_2d_hd.mp4`)
 
 - **Direct Download (9:16 Anime 2D):** [kinnaur_anime_2d_hd.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/kinnaur_anime_2d_hd.mp4)
 - **Format:** `1080×1920` (9:16), `24 fps`, H.264 + AAC stereo (`37.4 MB`, `79.62s`, exact A/V sync)
@@ -36,7 +48,7 @@
 
 ---
 
-## 4. Kinnaur Black Ice — 3D Documentary Reel (`kinnaur_3d_reel.mp4`)
+## 5. Kinnaur Black Ice — 3D Documentary Reel (`kinnaur_3d_reel.mp4`)
 
 - **Direct Download (9:16 3D Reel):** [kinnaur_3d_reel.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/kinnaur_3d_reel.mp4) (`34.2 MB`, `79.61s`, `1080×1920`, `24 fps`)
 
@@ -45,7 +57,7 @@
 
 ---
 
-## 5. Chanakya Wisdom Reel — HD Version (`final_reel_hd.mp4`)
+## 6. Chanakya Wisdom Reel — HD Version (`final_reel_hd.mp4`)
 
 - **Direct Download (HD):** [final_reel_hd.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/final_reel_hd.mp4) (`27.2 MB`, `51.73s`, `1080×1920`, `30 fps`)
 - **Standard Version:** [final_reel.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/final_reel.mp4) (`22.7 MB`)
