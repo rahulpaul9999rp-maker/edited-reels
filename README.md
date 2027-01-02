@@ -1,5 +1,21 @@
 # Edited Reels
 
+## 0. @EDGROWW — Top 5 Allied Healthcare Courses Without NEET v2 (Whisper-Synced + Cartoon Illustrations + Vector Motion) (`edgroww_top5_v2_illustrated_1080p.mp4`)
+
+- **Direct Download (16:9 YouTube Full HD v2):** [edgroww_top5_v2_illustrated_1080p.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/edgroww_top5_v2_illustrated_1080p.mp4)
+- **Format:** `1920×1080` (16:9), **`30 fps`**, H.264 + AAC stereo `48 kHz` (`45.1 MB`, `306.43s` / `5m 06.4s`, `0.000s` A/V sync, `-13.9 LUFS`, `+faststart`)
+- **Upgraded in v2:**
+  - **100% `faster-whisper` voiceover-synced** 80-scene timeline (fixed mid-video drift to ±0.1s!)
+  - **10 cohesive custom cartoon/flat-vector illustrations** (student, healthcare specialist, warning clipboard, dialysis machine, optometry eye-care, OT theatre, MRI scanner, lab microscope, golden rules calendar, YouTube CTA student) popping in with spring bounces, sparkle bursts & seamless borderless blend on cream cards
+  - **Animated floating vector shapes, ECG pulse, ringing bell SVG, LED counters, tilted stamps, checklists & flow diagrams**
+  - **NO extra BGM** — preserves user's `new.audio.mp3` (with baked BGM) + frame-synced 100% copyright-free synthesized SFX
+
+### Top 5 Allied Healthcare v2 Illustrated Preview
+![Edgroww Top 5 Allied Healthcare v2 QA](./edgroww_top5_v2_qa.jpg)
+
+---
+
+
 ## 0. @EDGROWW — Top 5 Allied Healthcare Courses Without NEET (16:9 YouTube HD + Copyright-Free SFX) (`edgroww_top5_allied_health_1080p_sfx.mp4`)
 
 - **Direct Download (16:9 YouTube Full HD):** [edgroww_top5_allied_health_1080p_sfx.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/edgroww_top5_allied_health_1080p_sfx.mp4)
