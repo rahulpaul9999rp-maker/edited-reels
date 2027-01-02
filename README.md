@@ -1,5 +1,17 @@
 # Edited Reels
 
+## 0. @EDGROWW — Top 5 Allied Healthcare Courses Without NEET (16:9 YouTube HD + Copyright-Free SFX) (`edgroww_top5_allied_health_1080p_sfx.mp4`)
+
+- **Direct Download (16:9 YouTube Full HD):** [edgroww_top5_allied_health_1080p_sfx.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/edgroww_top5_allied_health_1080p_sfx.mp4)
+- **Format:** `1920×1080` (16:9), **`30 fps`**, H.264 + AAC stereo `48 kHz` (`49.9 MB`, `306.43s` / `5m 06.4s`, `0.000s` A/V sync, `-13.9 LUFS`, `+faststart`)
+- **Style:** Petrol Pump reference motion-graphics style — **80 fast full-screen scenes** (`~3.8s` avg change), zero 2D/3D cartoons, bold `Bebas Neue Bold` / `Montserrat Black` typography, LED meters, rubber stamps, ascending staircases, checklists, flow diagrams, comment CTA, and **frame-synced 100% copyright-free synthesized SFX** layered with the user's `new.audio.mp3` BGM.
+
+### Top 5 Allied Healthcare Preview
+![Edgroww Top 5 Allied Healthcare QA](./edgroww_top5_qa.jpg)
+
+---
+
+
 ## 1. Chanakya Niti — 5 Signs (v2 · Smooth `30 fps`, Zero Repeats, BGM + SFX) (`chanakya_5_v2_hd.mp4`)
 
 - **Direct Download (9:16 HD 30fps):** [chanakya_5_v2_hd.mp4](https://github.com/rahulpaul9999rp-maker/edited-reels/raw/main/chanakya_5_v2_hd.mp4)
